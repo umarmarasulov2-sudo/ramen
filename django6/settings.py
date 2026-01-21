@@ -25,7 +25,7 @@ SECRET_KEY = 'django-insecure-=&)(qgsma&f&uoda%i9)-v0-5^1l^whkx9%)z7(%7h_6^-9@#t
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['Umergg67.pythonanywhere.com']
 
 
 # Application definition
@@ -105,7 +105,7 @@ AUTH_PASSWORD_VALIDATORS = [
 
 LANGUAGE_CODE = 'ru-ru'
 
-TIME_ZONE = 'Asia/Biskek'
+TIME_ZONE = 'Asia/Bishkek'
 
 USE_I18N = True
 
@@ -120,4 +120,4 @@ STATIC_URL = 'static/'
 STATICfles_dirs = [
     BASE_DIR / 'static'
 ]
-#STATIC_root = base_dir / 'static'
+STATIC_root = BASE_DIR / 'staticfiles'
